@@ -1,0 +1,19 @@
+# python-edtech-verification-delivery
+
+> Typed Python example that resends an edtech verification SMS and reports its delivery state.
+
+## What this repository proves
+
+User outcome: A typed deadline-aware resend workflow with an educator-facing delivery report.
+Use case: edtech-verification-delivery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `sms.resend`
+
+Infrai capabilities used: sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `tests/test_verification_delivery.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
